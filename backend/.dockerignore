@@ -1,0 +1,8 @@
+target/
+.git/
+.mvn/
+.classpath
+.project
+.settings/
+*.iml
+.DS_Store

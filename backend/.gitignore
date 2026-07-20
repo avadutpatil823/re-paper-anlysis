@@ -1,0 +1,37 @@
+# Compiled class file
+*.class
+
+# Log files
+*.log
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Maven build target directory
+target/
+
+# IDE & Editor files
+.idea/
+.metadata/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment & local secret files
+.env
+.env.local
+*.properties
+application-*.properties
+application-*.yml

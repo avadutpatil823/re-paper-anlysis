@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Maven & Java Build Output
+target/
+**/target/
+*.jar
+*.war
+
+# Production Frontend Builds
+dist/
+**/dist/
+
+# Logs
+*.log
+**/*.log
+
+# Storage & Large Upload Files (preserve directory structure via .gitkeep)
+storage/papers/*
+!storage/papers/.gitkeep
+storage/exports/*
+!storage/exports/.gitkeep
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Environment & secret files
+.env
+.env.local
+*.properties
+**/*.properties
+application-*.properties
+application-*.yml
